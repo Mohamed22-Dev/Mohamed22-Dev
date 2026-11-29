@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" fill="none">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a1d"/>
+      <stop offset="50%" stop-color="#0a0e28"/>
+      <stop offset="100%" stop-color="#040614"/>
+    </linearGradient>
+
+    <!-- Avatar Glow Filter -->
+    <filter id="gold-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feComponentTransfer in="blur" result="glow1">
+        <feFuncA type="linear" slope="0.9"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="glow1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="avatar-clip">
+      <circle cx="760" cy="125" r="58"/>
+    </clipPath>
+  </defs>
+
+  <!-- Card Container -->
+  <rect width="900" height="250" rx="20" fill="url(#bg-grad)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Star Field Particles -->
+  <g fill="#ffffff">
+    <circle cx="40" cy="35" r="1.2" opacity="0.6"/>
+    <circle cx="120" cy="20" r="1.6" opacity="0.9"/>
+    <circle cx="230" cy="45" r="1.2" opacity="0.7"/>
+    <circle cx="370" cy="25" r="2.0" opacity="0.8"/>
+    <circle cx="520" cy="30" r="1.5" opacity="0.5"/>
+    <circle cx="680" cy="40" r="1.2" opacity="0.7"/>
+    <circle cx="830" cy="25" r="1.6" opacity="0.9"/>
+
+    <circle cx="70" cy="110" r="1.3" opacity="0.8"/>
+    <circle cx="190" cy="95" r="1.0" opacity="0.4"/>
+    <circle cx="310" cy="130" r="1.5" opacity="0.6"/>
+    <circle cx="440" cy="105" r="2.2" opacity="0.9"/>
+    <circle cx="580" cy="140" r="1.3" opacity="0.7"/>
+    <circle cx="640" cy="85" r="1.1" opacity="0.5"/>
+
+    <circle cx="30" cy="210" r="1.5" opacity="0.7"/>
+    <circle cx="150" cy="225" r="1.8" opacity="0.9"/>
+    <circle cx="280" cy="190" r="1.0" opacity="0.5"/>
+    <circle cx="390" cy="220" r="1.6" opacity="0.8"/>
+    <circle cx="500" cy="200" r="1.2" opacity="0.6"/>
+    <circle cx="610" cy="215" r="1.7" opacity="0.7"/>
+    <circle cx="730" cy="230" r="1.3" opacity="0.8"/>
+    <circle cx="860" cy="205" r="1.5" opacity="0.6"/>
+
+    <!-- Additional Cyan & Amber Accent Stars -->
+    <circle cx="100" cy="65" r="1.2" fill="#38bdf8" opacity="0.8"/>
+    <circle cx="480" cy="170" r="1.4" fill="#38bdf8" opacity="0.9"/>
+    <circle cx="800" cy="150" r="1.2" fill="#fbbf24" opacity="0.8"/>
+    <circle cx="260" cy="160" r="1.0" fill="#38bdf8" opacity="0.7"/>
+  </g>
+
+  <!-- Left Content -->
+  <!-- Tag -->
+  <text x="50" y="55" fill="#facc15" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="bold" letter-spacing="2">THE SUN</text>
+
+  <!-- Main Name -->
+  <text x="50" y="102" fill="#ffffff" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="900" letter-spacing="0.5">El Hairche Mohamed</text>
+
+  <!-- Description / Bio -->
+  <text x="50" y="142" fill="#e2e8f0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.2">
+    CODE WIZARD IN TRAINING <tspan fill="#38bdf8">|</tspan> WEB &amp; APP MISCHIEF MAKER <tspan fill="#38bdf8">|</tspan> CTRL+S IS MY BEST FRIEND.
+  </text>
+  <text x="50" y="165" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">
+    Working on PresenceManager right now.
+  </text>
+
+  <!-- Subtitle / Location -->
+  <text x="50" y="206" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">
+    Temara-Maroc  •  Cités des Métiers et des Compétences  •  4 followers
+  </text>
+
+  <!-- Right Content: Glowing Avatar -->
+  <!-- Outer Glow Ring -->
+  <circle cx="760" cy="125" r="65" fill="none" stroke="#facc15" stroke-width="3.5" filter="url(#gold-glow)" />
+  <circle cx="760" cy="125" r="61" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.8"/>
+
+  <!-- Avatar Image -->
+  <image href="https://github.com/Mohamed22-Dev.png" x="702" y="67" width="116" height="116" clip-path="url(#avatar-clip)" preserveAspectRatio="xMidYMid slice"/>
+
+  <!-- Inner Ring Border -->
+  <circle cx="760" cy="125" r="58" fill="none" stroke="#facc15" stroke-width="2.5"/>
+</svg>

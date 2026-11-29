@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="./header.svg" width="100%" alt="El Hairche Mohamed Header" />
+</p>
+
+<p align="center">
   <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3V3NzE2aWxmNHNkMjlrNWtzZDcxOWJyMHF2bzhpbGJobmp3ZGNzZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1469bm1PiYJSo/giphy.gif" width="350">
 </p>
 <p align="center">
