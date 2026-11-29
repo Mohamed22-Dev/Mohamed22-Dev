@@ -57,7 +57,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,java,html,css,js,bootstrap,php,firebase,mysql,git,github,arduino,cpp&theme=dark" alt="Technologies Orbiting My Universe" />
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,java,html,css,js,bootstrap,php,firebase,mysql,git,github,arduino,c,discord&theme=dark" alt="Technologies Orbiting My Universe" />
 </p>
 
 
