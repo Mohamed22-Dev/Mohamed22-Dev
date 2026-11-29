@@ -1,25 +1,6 @@
-<table align="center" width="100%" style="background: linear-gradient(135deg, #070a1d 0%, #0a0e28 50%, #040614 100%); border: 1.5px solid #1e293b; border-radius: 20px; padding: 15px 25px; box-sizing: border-box;">
-  <tr>
-    <td align="left" style="vertical-align: middle; padding: 15px;">
-      <p style="color: #facc15; font-family: 'Courier New', Courier, monospace; font-size: 14px; font-weight: bold; letter-spacing: 2px; margin: 0 0 10px 0;">THE SUN</p>
-      <h1 style="color: #ffffff; font-size: 32px; font-weight: 900; margin: 0 0 12px 0; font-family: system-ui, -apple-system, sans-serif; letter-spacing: 0.5px;">El Hairche Mohamed</h1>
-      <p style="color: #e2e8f0; font-size: 13.5px; font-weight: 700; line-height: 1.5; margin: 0 0 8px 0; font-family: system-ui, -apple-system, sans-serif;">
-        CODE WIZARD IN TRAINING <span style="color: #38bdf8;">|</span> WEB &amp; APP MISCHIEF MAKER <span style="color: #38bdf8;">|</span> CTRL+S IS MY BEST FRIEND.
-      </p>
-      <p style="color: #cbd5e1; font-size: 13.5px; font-weight: 600; margin: 0 0 15px 0; font-family: system-ui, -apple-system, sans-serif;">
-        Working on PresenceManager right now.
-      </p>
-      <p style="color: #94a3b8; font-size: 13px; font-weight: 500; margin: 0; font-family: system-ui, -apple-system, sans-serif;">
-        Temara-Maroc &bull; Cités des Métiers et des Compétences &bull; 4 followers
-      </p>
-    </td>
-    <td align="center" style="vertical-align: middle; width: 160px; padding: 15px;">
-      <div style="width: 115px; height: 115px; border-radius: 50%; border: 3.5px solid #facc15; overflow: hidden; box-shadow: 0 0 20px rgba(250,204,21,0.7); margin: 0 auto;">
-        <img src="https://github.com/Mohamed22-Dev.png" width="115" height="115" style="width: 100%; height: 100%; object-fit: cover; display: block;" alt="El Hairche Mohamed">
-      </div>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./header.svg" width="100%" alt="El Hairche Mohamed Header" />
+</p>
 
 <p align="center">
   <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3V3NzE2aWxmNHNkMjlrNWtzZDcxOWJyMHF2bzhpbGJobmp3ZGNzZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1469bm1PiYJSo/giphy.gif" width="350">
