@@ -2,22 +2,7 @@
   <img src="./header.svg" width="100%" alt="El Hairche Mohamed Header" />
 </p>
 
-<p align="center">
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3V3NzE2aWxmNHNkMjlrNWtzZDcxOWJyMHF2bzhpbGJobmp3ZGNzZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1469bm1PiYJSo/giphy.gif" width="350">
-</p>
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?color=FF0000&center=true&vCenter=true&width=200&size=35&lines=YO">
-</p>
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=18&duration=2000&pause=500&color=FF0000&center=true&vCenter=true&width=1000&height=120&lines=HI+I'M+MOHAMED+EL+HAIRCHE+%3C%2F%3E;WELCOME+TO+MY+PROFILE;DIGITAL+DEVELOPMENT+STUDENT" />
 
-</p>
-<p align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3dsa2M5MDN4a2cxZzltNTQyNnYyaWNraDdubWkwZW5uNjlsZTJxZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MYI6NK4JOGpOzOriEg/giphy.gif" width="300"/>
-</p>
-<p align="center">
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNTBhOTdrdmR1aXJ2YmEzZHk4MTFjeGxsNWRqNHRhZXBsYWdmeXVnMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/hrLmVMZR8sXUdn9k3r/giphy.gif" width="300"/>
-</p>
 
 ## 🧑‍💻 About Me
 
@@ -60,6 +45,15 @@
        
 <p align="center">
   <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDliOTl1OWgzeGxybXV3Mmh1dW9xcXJud2hodmNleHQzMWVpamZ5NCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/cn2noc6qR0HjAfVzmn/giphy.gif" width="300" />
+</p>
+
+---
+
+<h2 align="center">🪐 MY TECH UNIVERSE</h2>
+<p align="center"><em>"Exploring the technologies that power my creativity."</em></p>
+
+<p align="center">
+  <img src="./developer-galaxy.svg" width="100%" alt="My Tech Universe - Developer Galaxy" />
 </p>
 
 
