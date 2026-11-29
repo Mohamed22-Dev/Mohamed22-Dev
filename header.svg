@@ -86,7 +86,7 @@
   <circle cx="760" cy="125" r="61" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.8"/>
 
   <!-- Avatar Image -->
-  <image href="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/main/image/mohamed.jpg" xlink:href="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/main/image/mohamed.jpg" x="702" y="67" width="116" height="116" clip-path="url(#avatar-clip)" preserveAspectRatio="xMidYMid slice"/>
+  <image href="https://github.com/Mohamed22-Dev.png" xlink:href="https://github.com/Mohamed22-Dev.png" x="702" y="67" width="116" height="116" clip-path="url(#avatar-clip)" preserveAspectRatio="xMidYMid slice"/>
 
   <!-- Inner Ring Border -->
   <circle cx="760" cy="125" r="58" fill="none" stroke="#facc15" stroke-width="2.5"/>
