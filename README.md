@@ -1,6 +1,23 @@
-<p align="center">
-  <img src="./header.svg" width="100%" alt="El Hairche Mohamed Header" />
-</p>
+<table align="center" width="100%" style="background: radial-gradient(circle at top left, #0d1127, #050711); border: 1px solid #1e293b; border-radius: 16px; padding: 25px;">
+  <tr>
+    <td align="left" style="vertical-align: middle; padding-right: 20px;">
+      <span style="color: #facc15; font-family: monospace; font-size: 14px; font-weight: bold; letter-spacing: 2px;">THE SUN</span>
+      <h1 style="color: #ffffff; font-size: 32px; font-weight: 900; margin: 8px 0 12px 0; font-family: system-ui, sans-serif;">El Hairche Mohamed</h1>
+      <p style="color: #e2e8f0; font-size: 13.5px; font-weight: 700; line-height: 1.5; margin: 0 0 10px 0; font-family: system-ui, sans-serif;">
+        CODE WIZARD IN TRAINING <span style="color: #38bdf8;">|</span> WEB &amp; APP MISCHIEF MAKER <span style="color: #38bdf8;">|</span> CTRL+S IS MY BEST FRIEND.<br>
+        Working on PresenceManager right now.
+      </p>
+      <p style="color: #94a3b8; font-size: 13px; font-weight: 500; margin: 0; font-family: system-ui, sans-serif;">
+        Temara-Maroc &bull; Cités des Métiers et des Compétences &bull; 4 followers
+      </p>
+    </td>
+    <td align="center" style="vertical-align: middle; width: 140px;">
+      <a href="https://github.com/Mohamed22-Dev">
+        <img src="https://github.com/Mohamed22-Dev.png" width="115" height="115" style="border-radius: 50%; border: 3.5px solid #facc15; box-shadow: 0 0 15px rgba(250,204,21,0.5);" alt="El Hairche Mohamed">
+      </a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3V3NzE2aWxmNHNkMjlrNWtzZDcxOWJyMHF2bzhpbGJobmp3ZGNzZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1469bm1PiYJSo/giphy.gif" width="350">
