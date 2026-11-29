@@ -56,6 +56,10 @@
   <img src="./developer-galaxy.svg" width="100%" alt="My Tech Universe - Developer Galaxy" />
 </p>
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,java,html,css,js,bootstrap,php,firebase,mysql,git,github,arduino,cpp&theme=dark" alt="Technologies Orbiting My Universe" />
+</p>
+
 
 ---
 <h2 align="center">🧠 Soft Skills</h2>
