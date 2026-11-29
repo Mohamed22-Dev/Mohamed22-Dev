@@ -12,7 +12,7 @@
 ## 🌌 My Developer Galaxy
 
 <p align="center">
-  <img src="./assets/developer-galaxy.svg" alt="Developer galaxy showing my technologies" width="100%" />
+  <img src="./developer-galaxy.svg" alt="Developer galaxy showing my technologies" width="100%" />
 </p>
 
 ## 🛠️ Technologies & Tools
