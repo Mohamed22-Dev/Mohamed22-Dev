@@ -14,8 +14,8 @@
       </p>
     </td>
     <td align="center" style="vertical-align: middle; width: 160px; padding: 15px;">
-      <div style="position: relative; width: 125px; height: 125px; margin: 0 auto;">
-        <img src="https://github.com/Mohamed22-Dev.png" width="120" height="120" style="border-radius: 50%; border: 3.5px solid #facc15; box-shadow: 0 0 20px rgba(250,204,21,0.7), 0 0 10px rgba(56,189,248,0.7); object-fit: cover;" alt="El Hairche Mohamed">
+      <div style="width: 115px; height: 115px; border-radius: 50%; border: 3.5px solid #facc15; overflow: hidden; box-shadow: 0 0 20px rgba(250,204,21,0.7); margin: 0 auto;">
+        <img src="https://github.com/Mohamed22-Dev.png" width="115" height="115" style="width: 100%; height: 100%; object-fit: cover; display: block;" alt="El Hairche Mohamed">
       </div>
     </td>
   </tr>
