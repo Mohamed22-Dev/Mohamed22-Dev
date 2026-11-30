@@ -98,11 +98,19 @@
   <tr>
     <td align="center" style="padding: 10px;">
       <a href="https://github.com/Mohamed22-Dev">
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohamed22-Dev&theme=react-dark&bg_color=070a1d&color=38bdf8&line=38bdf8&point=facc15&area=true&hide_border=false&border=1e293b" width="100%" alt="Mohamed22-Dev Activity Graph" />
+        <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohamed22-Dev&theme=tokyo-night&area=true&hide_border=true" width="100%" alt="Mohamed22-Dev Activity Graph" />
       </a>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/output/pacman-contribution-graph.svg">
+    <img alt="Pacman Contribution Graph" src="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/output/pacman-contribution-graph-dark.svg" width="100%">
+  </picture>
+</p>
 
 ---
 
