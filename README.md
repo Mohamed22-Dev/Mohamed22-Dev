@@ -111,7 +111,7 @@
 </table>
 
 <p align="center">
-  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" width="700" alt="Projects Animation GIF" />
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" width="900" alt="Projects Animation GIF" />
 </p>
 
 ---
