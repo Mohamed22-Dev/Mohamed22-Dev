@@ -4,18 +4,17 @@
 
 
 
-## 🧑‍💻 About Me
+## 🌌 About Me
 
-- ✦︎ 🎓 Digital Development Student  
-- ✦︎ 💻 Passionate about Web Development  
-- ✦︎ 🚀 Future Full Stack Developer  
-- ✦︎  🌱 Learning React, PHP & Backend  
-- ✦︎ ⚡ I build modern & creative websites
-- ✦︎ 🌍  I'm based in The Moon 🌚<br>
-- ✦︎ ✉️  You can contact me at mohamedelhairche2007@gmail.com<br>
-- ✦︎ 🚀  I'm currently working on my own project <br>
-- ✦︎ 🧠  I'm learning Swift / Flutter and some other languages 💪🏼<br>
-<br>
+- 👨‍💻 Digital Development Student
+- 📱 Interested in Android App Development
+- 🌐 Exploring Web Development
+- ⚡ Working with Kotlin & Jetpack Compose
+- 🔥 Exploring Firebase, SQL & Backend Technologies
+- 🚀 Building and developing multiple personal projects
+- 🧠 Always learning new technologies and improving my skills
+- 🇲🇦 Based in Morocco
+
 <a href="https://github.com/Mohamed22-Dev" target="_blank" rel="noreferrer">
   <img src="https://img.shields.io/github/followers/Mohamed22-Dev?logo=github&style=for-the-badge&color=00F7FF&labelColor=0f172a" />
 </a>
