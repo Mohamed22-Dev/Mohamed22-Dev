@@ -94,12 +94,14 @@
     </td>
   </tr>
 
-  <!-- Row 3: Activity Graph -->
+  <!-- Row 3: Activity & Profile Details Cards -->
   <tr>
     <td align="center" style="padding: 10px;">
-      <a href="https://github.com/Mohamed22-Dev">
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohamed22-Dev&theme=tokyo-night&area=true&hide_border=true" width="100%" alt="Mohamed22-Dev Activity Graph" />
-      </a>
+      <p align="center">
+        <a href="https://github.com/Mohamed22-Dev">
+          <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mohamed22-Dev&theme=tokyonight" width="100%" alt="Mohamed22-Dev GitHub Profile Summary" />
+        </a>
+      </p>
     </td>
   </tr>
 </table>
