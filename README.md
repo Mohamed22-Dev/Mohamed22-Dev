@@ -42,8 +42,8 @@
 <h2 align="center">📊 COSMIC GITHUB DASHBOARD</h2>
 <p align="center"><em>"Real-time dynamic activity and achievements powered by GitHub API."</em></p>
 
-<!-- Cosmic Dashboard Container with Starry Space Background -->
-<table align="center" width="100%" style="background: radial-gradient(circle at 15% 15%, #ffffff 1px, transparent 1px), radial-gradient(circle at 85% 20%, #ffffff 1.5px, transparent 1px), radial-gradient(circle at 45% 75%, #ffffff 1px, transparent 1px), radial-gradient(circle at 75% 80%, #ffffff 1.2px, transparent 1px), radial-gradient(circle at 25% 85%, #ffffff 1.5px, transparent 1px), radial-gradient(circle at 60% 30%, #38bdf8 1.2px, transparent 1px), radial-gradient(circle at 90% 65%, #facc15 1.2px, transparent 1px), linear-gradient(135deg, #070a1d 0%, #0a0e28 50%, #040614 100%); background-size: 200px 200px, 250px 250px, 180px 180px, 220px 220px, 190px 190px, 300px 300px, 280px 280px, 100% 100%; border: 1.5px solid #1e293b; border-radius: 20px; padding: 20px; box-sizing: border-box;">
+<!-- Cosmic Dashboard Container with Starry Space Dots -->
+<table align="center" width="100%" style="background-color: #070a1d; background-image: radial-gradient(#ffffff 1.5px, transparent 1.5px), radial-gradient(#38bdf8 1px, transparent 1px), radial-gradient(#facc15 1px, transparent 1px), radial-gradient(#a78bfa 1px, transparent 1px); background-size: 80px 80px, 120px 120px, 160px 160px, 200px 200px; background-position: 0 0, 40px 40px, 80px 20px, 100px 100px; border: 1.5px solid #1e293b; border-radius: 20px; padding: 20px; box-sizing: border-box;">
   <!-- Row 1: Streak Stats -->
   <tr>
     <td align="center" style="padding: 10px;">
@@ -75,36 +75,39 @@
 <h2 align="center">🚀 MY PROJECTS – EXPLORE MY UNIVERSE</h2>
 <p align="center"><em>"Floating project moons orbiting in my personal coding universe."</em></p>
 
-<!-- 2x2 Galaxy Grid of Project Cards -->
-<table align="center" width="100%" style="background: radial-gradient(circle at 15% 15%, #ffffff 1px, transparent 1px), radial-gradient(circle at 85% 20%, #ffffff 1.5px, transparent 1px), radial-gradient(circle at 45% 75%, #ffffff 1px, transparent 1px), radial-gradient(circle at 75% 80%, #ffffff 1.2px, transparent 1px), radial-gradient(circle at 25% 85%, #ffffff 1.5px, transparent 1px), radial-gradient(circle at 60% 30%, #38bdf8 1.2px, transparent 1px), radial-gradient(circle at 90% 65%, #facc15 1.2px, transparent 1px), linear-gradient(135deg, #070a1d 0%, #0a0e28 50%, #040614 100%); background-size: 200px 200px, 250px 250px, 180px 180px, 220px 220px, 190px 190px, 300px 300px, 280px 280px, 100% 100%; border: 1.5px solid #1e293b; border-radius: 20px; padding: 15px; box-sizing: border-box;">
+<!-- 2x2 Galaxy Grid of Project Cards with Starry Space Background -->
+<table align="center" width="100%" style="background-color: #070a1d; background-image: radial-gradient(#ffffff 1.5px, transparent 1.5px), radial-gradient(#38bdf8 1px, transparent 1px), radial-gradient(#facc15 1px, transparent 1px), radial-gradient(#a78bfa 1px, transparent 1px); background-size: 80px 80px, 120px 120px, 160px 160px, 200px 200px; background-position: 0 0, 40px 40px, 80px 20px, 100px 100px; border: 1.5px solid #1e293b; border-radius: 20px; padding: 20px; box-sizing: border-box;">
   <!-- Row 1: MOON 01 & MOON 02 -->
   <tr>
-    <td align="center" width="50%" style="padding: 10px; vertical-align: top;">
+    <td align="left" width="50%" style="padding: 12px; vertical-align: top;">
+      <p align="left" style="color: #facc15; font-family: monospace; font-size: 13px; font-weight: bold; letter-spacing: 2px; margin: 0 0 6px 4px;">🪐 MOON 01</p>
       <a href="https://github.com/Mohamed22-Dev/TintVision" target="_blank">
-        <img src="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/main/assets/moon-01.svg" width="100%" alt="MOON 01 - TintVision" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohamed22-Dev&repo=TintVision&theme=tokyonight&bg_color=070a1d&title_color=facc15&text_color=ffffff&icon_color=38bdf8&border_color=1e293b&show_owner=false" width="100%" alt="TintVision" />
       </a>
     </td>
-    <td align="center" width="50%" style="padding: 10px; vertical-align: top;">
+    <td align="left" width="50%" style="padding: 12px; vertical-align: top;">
+      <p align="left" style="color: #facc15; font-family: monospace; font-size: 13px; font-weight: bold; letter-spacing: 2px; margin: 0 0 6px 4px;">🪐 MOON 02</p>
       <a href="https://github.com/Mohamed22-Dev/VYORA" target="_blank">
-        <img src="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/main/assets/moon-02.svg" width="100%" alt="MOON 02 - VYORA" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohamed22-Dev&repo=VYORA&theme=tokyonight&bg_color=070a1d&title_color=facc15&text_color=ffffff&icon_color=38bdf8&border_color=1e293b&show_owner=false" width="100%" alt="VYORA" />
       </a>
     </td>
   </tr>
 
   <!-- Row 2: MOON 03 & MOON 04 -->
   <tr>
-    <td align="center" width="50%" style="padding: 10px; vertical-align: top;">
+    <td align="left" width="50%" style="padding: 12px; vertical-align: top;">
+      <p align="left" style="color: #facc15; font-family: monospace; font-size: 13px; font-weight: bold; letter-spacing: 2px; margin: 0 0 6px 4px;">🪐 MOON 03</p>
       <a href="https://github.com/Mohamed22-Dev/AquaTrack" target="_blank">
-        <img src="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/main/assets/moon-03.svg" width="100%" alt="MOON 03 - AquaTrack" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohamed22-Dev&repo=AquaTrack&theme=tokyonight&bg_color=070a1d&title_color=facc15&text_color=ffffff&icon_color=38bdf8&border_color=1e293b&show_owner=false" width="100%" alt="AquaTrack" />
       </a>
     </td>
-    <td align="center" width="50%" style="padding: 10px; vertical-align: top;">
+    <td align="left" width="50%" style="padding: 12px; vertical-align: top;">
+      <p align="left" style="color: #facc15; font-family: monospace; font-size: 13px; font-weight: bold; letter-spacing: 2px; margin: 0 0 6px 4px;">🪐 MOON 04</p>
       <a href="https://github.com/Mohamed22-Dev/Suiverliverson" target="_blank">
-        <img src="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/main/assets/moon-04.svg" width="100%" alt="MOON 04 - Suiverliverson" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohamed22-Dev&repo=Suiverliverson&theme=tokyonight&bg_color=070a1d&title_color=facc15&text_color=ffffff&icon_color=38bdf8&border_color=1e293b&show_owner=false" width="100%" alt="Suiverliverson" />
       </a>
     </td>
   </tr>
-</table>
 </table>
 
 <p align="center">
