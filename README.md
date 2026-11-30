@@ -2,8 +2,6 @@
   <img src="./header.svg" width="100%" alt="El Hairche Mohamed Header" />
 </p>
 
-
-
 <p align="center">
   <a href="mailto:elhaircheemohamed@gmail.com">
     <img src="./assets/about-me.svg" width="100%" alt="About Me - Mohamed El Hairche" />
@@ -31,12 +29,10 @@
   <img src="https://raw.githubusercontent.com/Kawtar-Elg/KAWTAR-Elg/main/coding-typing.gif" width="350"/>
 </p>
 
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,py,arduino,c,discord,gmail,instagram,linkedin,pycharm,vscode,windows,=dark" />
 </p>
-     <p align="center">
-       
+
 <p align="center">
   <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDliOTl1OWgzeGxybXV3Mmh1dW9xcXJud2hodmNleHQzMWVpamZ5NCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/cn2noc6qR0HjAfVzmn/giphy.gif" width="300" />
 </p>
@@ -54,17 +50,14 @@
   <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,java,html,css,js,bootstrap,php,firebase,mysql,git,github,arduino,c,discord&theme=dark" alt="Technologies Orbiting My Universe" />
 </p>
 
-
 ---
+
 <p align="center">
   <img src="./assets/soft-skills.svg" width="100%" alt="Soft Skills - Mohamed El Hairche" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Mohamed22-Dev&theme=tokyonight&hide_border=true" />
-</p>
-
 ---
+
 <h2 align="center">📊 COSMIC GITHUB DASHBOARD</h2>
 <p align="center"><em>"Real-time dynamic activity and achievements powered by GitHub API."</em></p>
 
@@ -93,39 +86,13 @@
       </p>
     </td>
   </tr>
-
-  <!-- Row 3: Activity & Profile Details Cards -->
-  <tr>
-    <td align="center" style="padding: 10px;">
-      <p align="center">
-        <a href="https://github.com/Mohamed22-Dev">
-          <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mohamed22-Dev&theme=tokyonight" width="100%" alt="Mohamed22-Dev GitHub Profile Summary" />
-        </a>
-      </p>
-    </td>
-  </tr>
 </table>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/output/pacman-contribution-graph.svg">
-    <img alt="Pacman Contribution Graph" src="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/output/pacman-contribution-graph-dark.svg" width="100%">
-  </picture>
-</p>
 
 ---
 
-
-
-_
-
-
 ## 🌐 Connect With Me
 
-
- 
-  <p align="center">
+<p align="center">
   <a href="https://www.linkedin.com/in/mohamde-el-hairche-668b23438/" target="_blank">
     <picture> 
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> 
@@ -133,7 +100,8 @@ _
       <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> 
     </picture> 
   </a>
-   <a href="https://mohamed22-dev.github.io/Portfolio-/">
+  &nbsp;&nbsp;
+  <a href="https://mohamed22-dev.github.io/Portfolio-/">
     <img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
 </p>
@@ -143,8 +111,11 @@ _
 <p align="center">
   🚀 Always learning • Always building • Always improving
 </p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/output/pacman-contribution-graph.svg">
-</picture>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/output/pacman-contribution-graph.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Mohamed22-Dev/Mohamed22-Dev/output/pacman-contribution-graph.svg" width="100%">
+  </picture>
+</p>
