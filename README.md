@@ -4,16 +4,9 @@
 
 
 
-## 🌌 About Me
-
-- 👨‍💻 Digital Development Student
-- 📱 Interested in Android App Development
-- 🌐 Exploring Web Development
-- ⚡ Working with Kotlin & Jetpack Compose
-- 🔥 Exploring Firebase, SQL & Backend Technologies
-- 🚀 Building and developing multiple personal projects
-- 🧠 Always learning new technologies and improving my skills
-- 🇲🇦 Based in Morocco
+<p align="center">
+  <img src="./assets/about-me.svg" width="100%" alt="About Me - Mohamed El Hairche" />
+</p>
 
 <a href="https://github.com/Mohamed22-Dev" target="_blank" rel="noreferrer">
   <img src="https://img.shields.io/github/followers/Mohamed22-Dev?logo=github&style=for-the-badge&color=00F7FF&labelColor=0f172a" />
