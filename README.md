@@ -79,35 +79,32 @@
 <table align="center" width="100%" style="background: linear-gradient(135deg, #070a1d 0%, #0a0e28 50%, #040614 100%); border: 1.5px solid #1e293b; border-radius: 20px; padding: 15px; box-sizing: border-box;">
   <!-- Row 1: MOON 01 & MOON 02 -->
   <tr>
-    <td align="left" width="50%" style="padding: 12px; vertical-align: top;">
-      <p align="left" style="color: #facc15; font-family: monospace; font-size: 13px; font-weight: bold; letter-spacing: 2px; margin: 0 0 6px 4px;">🪐 MOON 01</p>
+    <td align="center" width="50%" style="padding: 10px; vertical-align: top;">
       <a href="https://github.com/Mohamed22-Dev/TintVision" target="_blank">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohamed22-Dev&repo=TintVision&theme=tokyonight&bg_color=070a1d&title_color=facc15&text_color=ffffff&icon_color=38bdf8&border_color=1e293b&show_owner=false" width="100%" alt="TintVision" />
+        <img src="./assets/moon-01.svg" width="100%" alt="TintVision - MOON 01" />
       </a>
     </td>
-    <td align="left" width="50%" style="padding: 12px; vertical-align: top;">
-      <p align="left" style="color: #facc15; font-family: monospace; font-size: 13px; font-weight: bold; letter-spacing: 2px; margin: 0 0 6px 4px;">🪐 MOON 02</p>
+    <td align="center" width="50%" style="padding: 10px; vertical-align: top;">
       <a href="https://github.com/Mohamed22-Dev/VYORA" target="_blank">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohamed22-Dev&repo=VYORA&theme=tokyonight&bg_color=070a1d&title_color=facc15&text_color=ffffff&icon_color=38bdf8&border_color=1e293b&show_owner=false" width="100%" alt="VYORA" />
+        <img src="./assets/moon-02.svg" width="100%" alt="VYORA - MOON 02" />
       </a>
     </td>
   </tr>
 
   <!-- Row 2: MOON 03 & MOON 04 -->
   <tr>
-    <td align="left" width="50%" style="padding: 12px; vertical-align: top;">
-      <p align="left" style="color: #facc15; font-family: monospace; font-size: 13px; font-weight: bold; letter-spacing: 2px; margin: 0 0 6px 4px;">🪐 MOON 03</p>
+    <td align="center" width="50%" style="padding: 10px; vertical-align: top;">
       <a href="https://github.com/Mohamed22-Dev/AquaTrack" target="_blank">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohamed22-Dev&repo=AquaTrack&theme=tokyonight&bg_color=070a1d&title_color=facc15&text_color=ffffff&icon_color=38bdf8&border_color=1e293b&show_owner=false" width="100%" alt="AquaTrack" />
+        <img src="./assets/moon-03.svg" width="100%" alt="AquaTrack - MOON 03" />
       </a>
     </td>
-    <td align="left" width="50%" style="padding: 12px; vertical-align: top;">
-      <p align="left" style="color: #facc15; font-family: monospace; font-size: 13px; font-weight: bold; letter-spacing: 2px; margin: 0 0 6px 4px;">🪐 MOON 04</p>
+    <td align="center" width="50%" style="padding: 10px; vertical-align: top;">
       <a href="https://github.com/Mohamed22-Dev/Suiverliverson" target="_blank">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohamed22-Dev&repo=Suiverliverson&theme=tokyonight&bg_color=070a1d&title_color=facc15&text_color=ffffff&icon_color=38bdf8&border_color=1e293b&show_owner=false" width="100%" alt="Suiverliverson" />
+        <img src="./assets/moon-04.svg" width="100%" alt="Suiverliverson - MOON 04" />
       </a>
     </td>
   </tr>
+</table>
 </table>
 
 ---
