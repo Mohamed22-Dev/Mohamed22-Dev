@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw, ImageFont
 os.makedirs('assets', exist_ok=True)
 
 # 1. Create SVG version
-svg_content = '''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" fill="none">
+svg_content = '''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570" fill="none">
   <defs>
     <radialGradient id="bg" cx="50%" cy="50%" r="75%">
       <stop offset="0%" stop-color="#1e1b4b"/>
@@ -23,8 +23,8 @@ svg_content = '''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="52
   </defs>
 
   <!-- Background Card -->
-  <rect width="1000" height="520" rx="24" fill="url(#bg)" stroke="#38bdf8" stroke-width="2" filter="url(#card-glow)"/>
-  <rect x="3" y="3" width="994" height="514" rx="22" fill="none" stroke="#a78bfa" stroke-width="1.5" opacity="0.6"/>
+  <rect width="1000" height="570" rx="24" fill="url(#bg)" stroke="#38bdf8" stroke-width="2" filter="url(#card-glow)"/>
+  <rect x="3" y="3" width="994" height="564" rx="22" fill="none" stroke="#a78bfa" stroke-width="1.5" opacity="0.6"/>
 
   <!-- Star Field Particles -->
   <g fill="#ffffff">
@@ -102,6 +102,11 @@ svg_content = '''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="52
     <text x="60" y="454">
       <tspan fill="#ffffff">🇲🇦   Based in Morocco</tspan>
     </text>
+
+    <!-- Item 9 -->
+    <text x="60" y="502">
+      <tspan fill="#38bdf8">📩   Contact Me: </tspan><tspan fill="#facc15">"elhaircheemohamed@gmail.com"</tspan>
+    </text>
   </g>
 </svg>'''
 
@@ -109,7 +114,7 @@ open('assets/about-me.svg', 'w', encoding='utf-8').write(svg_content)
 print('Successfully wrote assets/about-me.svg')
 
 # 2. Create PNG version using PIL
-width, height = 1000, 520
+width, height = 1000, 570
 img = Image.new('RGB', (width, height), color='#040614')
 draw = ImageDraw.Draw(img)
 
@@ -143,7 +148,8 @@ items = [
     "🔥   Exploring Firebase, SQL & Backend Technologies",
     "🚀   Building and developing multiple personal projects",
     "🧠   Always learning new technologies and improving my skills",
-    "🇲🇦   Based in Morocco"
+    "🇲🇦   Based in Morocco",
+    '📩   Contact Me: "elhaircheemohamed@gmail.com"'
 ]
 
 y_pos = 105
