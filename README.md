@@ -65,53 +65,50 @@
 </p>
 
 ---
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center">📊 COSMIC GITHUB DASHBOARD</h2>
+<p align="center"><em>"Real-time dynamic activity and achievements powered by GitHub API."</em></p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/My%20GitHub%20Activity-00FFAA?style=for-the-badge&logo=github&logoColor=black">
-</p>
+<!-- Cosmic Dashboard Container -->
+<table align="center" width="100%" style="background: linear-gradient(135deg, #070a1d 0%, #0a0e28 50%, #040614 100%); border: 1.5px solid #1e293b; border-radius: 20px; padding: 20px; box-sizing: border-box;">
+  <!-- Row 1: Streak Stats -->
+  <tr>
+    <td align="center" style="padding: 10px;">
+      <a href="https://github.com/Mohamed22-Dev">
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mohamed22-Dev&theme=tokyonight&background=070a1d&border=1e293b&stroke=38bdf8&ring=facc15&fire=f97316&currStreakNum=ffffff&sideNums=ffffff&sideLabels=94a3b8&currStreakLabel=facc15&hide_border=false" width="100%" alt="Mohamed22-Dev GitHub Streak Stats" />
+      </a>
+    </td>
+  </tr>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Mohamed22-Dev&theme=github-dark&hide_border=true" />
-</p>
+  <!-- Row 2: General Stats & Top Languages -->
+  <tr>
+    <td align="center" style="padding: 10px;">
+      <p align="center">
+        <a href="https://github.com/Mohamed22-Dev">
+          <img src="https://github-readme-stats.vercel.app/api?username=Mohamed22-Dev&show_icons=true&theme=tokyonight&bg_color=070a1d&title_color=facc15&text_color=ffffff&icon_color=38bdf8&border_color=1e293b&rank_icon=github" height="180" alt="Mohamed22-Dev General GitHub Stats" />
+        </a>
+        &nbsp;
+        <a href="https://github.com/Mohamed22-Dev">
+          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed22-Dev&layout=compact&theme=tokyonight&bg_color=070a1d&title_color=facc15&text_color=ffffff&icon_color=38bdf8&border_color=1e293b&hide_progress=false" height="180" alt="Mohamed22-Dev Top Languages" />
+        </a>
+      </p>
+    </td>
+  </tr>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohamed22-Dev&theme=react-dark&hide_border=true" width="500" />
-</p>
+  <!-- Row 3: Activity Graph -->
+  <tr>
+    <td align="center" style="padding: 10px;">
+      <a href="https://github.com/Mohamed22-Dev">
+        <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohamed22-Dev&theme=react-dark&bg_color=070a1d&color=38bdf8&line=38bdf8&point=facc15&area=true&hide_border=false&border=1e293b" width="100%" alt="Mohamed22-Dev Activity Graph" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🌐 Featured Projects
-
-### 💻 Project 1 – Portfolio Website
-🔗 https://mohamed22-dev.github.io/Portfolio-/ <br>
-✨ Modern UI / Responsive / Fast  
-
-<p align="center">
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeWJ5NXdxOWQ0dG9qY3E4eHB0MWc1YnoxMjFqMHgwZHNxZTR1NjNzaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xT9IgzoKnwFNmISR8I/giphy.gif" width="250" alt="Project animation"/>
-</p>
-
----
-
-### 🛒 Project 2 – Calculatrice-Scientifique
-🔗 https://github.com/Mohamed22-Dev/Calculatrice-Scientifique <br>
-⚡ React + API + Payment Integration  
-
-<p align="center">
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnk3ajJud2Q4bTk1OHMwbWZnZ3kwaTQzamMxMjM0YWFsYW5uY3luMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o7buibpMgSBln8dNu/giphy.gif" width="250" alt="Creative project animation"/>
-</p>
-
----
-
-### 📱 Project 3 – Drone-Autonome
-🔗 https://github.com/Mohamed22-Dev/Drone-Autonome <br>
-🚀 Clean Design + Smooth UX  
-
-<p align="center">
-  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="250"/>
-</p>
 
 
+_
 
 
 ## 🌐 Connect With Me
