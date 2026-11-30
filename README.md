@@ -121,15 +121,15 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohamde-el-hairche-668b23438/" target="_blank">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" width="45" height="45" alt="LinkedIn" />
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="42" height="42" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://mohamed22-dev.github.io/Portfolio-/" target="_blank">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/chrome.svg" width="45" height="45" alt="Portfolio" />
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/chrome.svg" width="42" height="42" alt="Portfolio" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="mailto:elhaircheemohamed@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/gmail.svg" width="45" height="45" alt="Gmail" />
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/gmail.svg" width="42" height="42" alt="Gmail" />
   </a>
 </p>
 
