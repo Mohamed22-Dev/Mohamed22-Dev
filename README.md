@@ -5,7 +5,9 @@
 
 
 <p align="center">
-  <img src="./assets/about-me.svg" width="100%" alt="About Me - Mohamed El Hairche" />
+  <a href="mailto:elhaircheemohamed@gmail.com">
+    <img src="./assets/about-me.svg" width="100%" alt="About Me - Mohamed El Hairche" />
+  </a>
 </p>
 
 <a href="https://github.com/Mohamed22-Dev" target="_blank" rel="noreferrer">
