@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw, ImageFont
 # Create assets directory
 os.makedirs('assets', exist_ok=True)
 
-# 1. Create SVG version
+# 1. Create SVG version with SVG vector icons inside circles
 svg_content = '''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="380" viewBox="0 0 1000 380" fill="none">
   <defs>
     <!-- Exact matching background gradient from header.svg and about-me.svg -->
@@ -55,68 +55,90 @@ svg_content = '''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www
   </g>
 
   <!-- Section Title -->
-  <text x="60" y="58" fill="#facc15" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="900" letter-spacing="1">🧠 Soft Skills</text>
+  <g transform="translate(60, 58)">
+    <!-- Brain Icon -->
+    <path d="M-15 -5 Q-20 -15 -10 -20 Q0 -25 5 -15 Q15 -25 25 -15 Q30 -5 20 5 Q10 15 -5 10 Z" fill="none" opacity="0"/>
+    <text fill="#facc15" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="900" letter-spacing="1">🧠 Soft Skills</text>
+  </g>
 
   <!-- Skill Grid Cards (3 columns x 2 rows) -->
   <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800">
-    <!-- Row 1, Col 1: Problem Solving -->
+
+    <!-- Row 1, Col 1: Problem Solving (Puzzle Icon) -->
     <g transform="translate(60, 95)">
       <rect width="270" height="100" rx="16" fill="#0b132b" stroke="#38bdf8" stroke-width="2" opacity="0.9"/>
-      <circle cx="35" cy="50" r="20" fill="#38bdf8" fill-opacity="0.15"/>
-      <text x="35" y="56" font-size="20" text-anchor="middle">🧩</text>
-      <text x="70" y="45" fill="#ffffff" font-size="16">Problem Solving</text>
-      <text x="70" y="68" fill="#38bdf8" font-size="12" font-weight="600">Analytical &amp; Logical</text>
+      <circle cx="45" cy="50" r="22" fill="#38bdf8" fill-opacity="0.15"/>
+      <!-- Puzzle Piece Path -->
+      <path d="M37 40 H45 V43 A4 4 0 0 0 53 43 V40 H53 V48 H50 A4 4 0 0 0 50 56 H53 V60 H45 V57 A4 4 0 0 0 37 57 V60 H37 V52 H40 A4 4 0 0 0 40 44 H37 Z" fill="#38bdf8"/>
+      <text x="82" y="45" fill="#ffffff" font-size="16">Problem Solving</text>
+      <text x="82" y="68" fill="#38bdf8" font-size="12" font-weight="600">Analytical &amp; Logical</text>
     </g>
 
-    <!-- Row 1, Col 2: Teamwork -->
+    <!-- Row 1, Col 2: Teamwork (People/Handshake Icon) -->
     <g transform="translate(365, 95)">
       <rect width="270" height="100" rx="16" fill="#0b132b" stroke="#22c55e" stroke-width="2" opacity="0.9"/>
-      <circle cx="35" cy="50" r="20" fill="#22c55e" fill-opacity="0.15"/>
-      <text x="35" y="56" font-size="20" text-anchor="middle">🤝</text>
-      <text x="70" y="45" fill="#ffffff" font-size="16">Teamwork</text>
-      <text x="70" y="68" fill="#22c55e" font-size="12" font-weight="600">Collaborative &amp; Supportive</text>
+      <circle cx="45" cy="50" r="22" fill="#22c55e" fill-opacity="0.15"/>
+      <!-- Teamwork Icon Path -->
+      <circle cx="40" cy="44" r="4" fill="#22c55e"/>
+      <circle cx="50" cy="44" r="4" fill="#22c55e"/>
+      <path d="M33 58 C33 51 47 51 47 58 M43 58 C43 51 57 51 57 58" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="82" y="45" fill="#ffffff" font-size="16">Teamwork</text>
+      <text x="82" y="68" fill="#22c55e" font-size="12" font-weight="600">Collaborative &amp; Supportive</text>
     </g>
 
-    <!-- Row 1, Col 3: Communication -->
+    <!-- Row 1, Col 3: Communication (Speech Bubble Icon) -->
     <g transform="translate(670, 95)">
       <rect width="270" height="100" rx="16" fill="#0b132b" stroke="#60a5fa" stroke-width="2" opacity="0.9"/>
-      <circle cx="35" cy="50" r="20" fill="#60a5fa" fill-opacity="0.15"/>
-      <text x="35" y="56" font-size="20" text-anchor="middle">💬</text>
-      <text x="70" y="45" fill="#ffffff" font-size="16">Communication</text>
-      <text x="70" y="68" fill="#60a5fa" font-size="12" font-weight="600">Clear &amp; Expressive</text>
+      <circle cx="45" cy="50" r="22" fill="#60a5fa" fill-opacity="0.15"/>
+      <!-- Speech Bubble Icon Path -->
+      <path d="M33 42 H57 V56 H43 L37 60 V56 H33 Z" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="40" cy="49" r="1.5" fill="#60a5fa"/>
+      <circle cx="45" cy="49" r="1.5" fill="#60a5fa"/>
+      <circle cx="50" cy="49" r="1.5" fill="#60a5fa"/>
+      <text x="82" y="45" fill="#ffffff" font-size="16">Communication</text>
+      <text x="82" y="68" fill="#60a5fa" font-size="12" font-weight="600">Clear &amp; Expressive</text>
     </g>
 
-    <!-- Row 2, Col 1: Creativity -->
+    <!-- Row 2, Col 1: Creativity (Palette/Brush Icon) -->
     <g transform="translate(60, 225)">
       <rect width="270" height="100" rx="16" fill="#0b132b" stroke="#f472b6" stroke-width="2" opacity="0.9"/>
-      <circle cx="35" cy="50" r="20" fill="#f472b6" fill-opacity="0.15"/>
-      <text x="35" y="56" font-size="20" text-anchor="middle">🎨</text>
-      <text x="70" y="45" fill="#ffffff" font-size="16">Creativity</text>
-      <text x="70" y="68" fill="#f472b6" font-size="12" font-weight="600">Innovative &amp; Unique</text>
+      <circle cx="45" cy="50" r="22" fill="#f472b6" fill-opacity="0.15"/>
+      <!-- Palette Icon Path -->
+      <path d="M45 38 C37 38 32 44 32 50 C32 56 37 62 45 62 C48 62 50 60 50 57 C50 55 49 54 50 53 C51 52 53 52 55 52 C58 52 60 48 57 42 C54 39 50 38 45 38 Z" fill="none" stroke="#f472b6" stroke-width="2.2"/>
+      <circle cx="39" cy="45" r="1.5" fill="#f472b6"/>
+      <circle cx="46" cy="43" r="1.5" fill="#f472b6"/>
+      <circle cx="52" cy="47" r="1.5" fill="#f472b6"/>
+      <text x="82" y="45" fill="#ffffff" font-size="16">Creativity</text>
+      <text x="82" y="68" fill="#f472b6" font-size="12" font-weight="600">Innovative &amp; Unique</text>
     </g>
 
-    <!-- Row 2, Col 2: Time Management -->
+    <!-- Row 2, Col 2: Time Management (Hourglass/Clock Icon) -->
     <g transform="translate(365, 225)">
       <rect width="270" height="100" rx="16" fill="#0b132b" stroke="#facc15" stroke-width="2" opacity="0.9"/>
-      <circle cx="35" cy="50" r="20" fill="#facc15" fill-opacity="0.15"/>
-      <text x="35" y="56" font-size="20" text-anchor="middle">⏳</text>
-      <text x="70" y="45" fill="#ffffff" font-size="16">Time Management</text>
-      <text x="70" y="68" fill="#facc15" font-size="12" font-weight="600">Punctual &amp; Organized</text>
+      <circle cx="45" cy="50" r="22" fill="#facc15" fill-opacity="0.15"/>
+      <!-- Hourglass / Clock Icon Path -->
+      <circle cx="45" cy="50" r="11" fill="none" stroke="#facc15" stroke-width="2.5"/>
+      <path d="M45 44 V50 L49 53" fill="none" stroke="#facc15" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="82" y="45" fill="#ffffff" font-size="16">Time Management</text>
+      <text x="82" y="68" fill="#facc15" font-size="12" font-weight="600">Punctual &amp; Organized</text>
     </g>
 
-    <!-- Row 2, Col 3: Adaptability -->
+    <!-- Row 2, Col 3: Adaptability (Rocket Icon) -->
     <g transform="translate(670, 225)">
       <rect width="270" height="100" rx="16" fill="#0b132b" stroke="#a78bfa" stroke-width="2" opacity="0.9"/>
-      <circle cx="35" cy="50" r="20" fill="#a78bfa" fill-opacity="0.15"/>
-      <text x="35" y="56" font-size="20" text-anchor="middle">🚀</text>
-      <text x="70" y="45" fill="#ffffff" font-size="16">Adaptability</text>
-      <text x="70" y="68" fill="#a78bfa" font-size="12" font-weight="600">Flexible &amp; Fast Learner</text>
+      <circle cx="45" cy="50" r="22" fill="#a78bfa" fill-opacity="0.15"/>
+      <!-- Rocket Icon Path -->
+      <path d="M45 37 C51 37 54 42 54 48 C54 53 50 58 45 61 C40 58 36 53 36 48 C36 42 39 37 45 37 Z" fill="none" stroke="#a78bfa" stroke-width="2.2"/>
+      <circle cx="45" cy="46" r="2" fill="#a78bfa"/>
+      <path d="M40 57 L36 62 M50 57 L54 62" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
+      <text x="82" y="45" fill="#ffffff" font-size="16">Adaptability</text>
+      <text x="82" y="68" fill="#a78bfa" font-size="12" font-weight="600">Flexible &amp; Fast Learner</text>
     </g>
   </g>
 </svg>'''
 
 open('assets/soft-skills.svg', 'w', encoding='utf-8').write(svg_content)
-print('Successfully wrote assets/soft-skills.svg')
+print('Successfully wrote assets/soft-skills.svg with vector icons')
 
 # 2. Create PNG version using PIL
 width, height = 1000, 380
@@ -146,21 +168,21 @@ except:
 # Title
 draw.text((60, 38), "🧠 Soft Skills", fill='#facc15', font=font_title)
 
-# Grid cards data: (x, y, emoji, title, sub, stroke_color)
+# Grid cards data
 cards = [
-    (60, 95, "🧩", "Problem Solving", "Analytical & Logical", '#38bdf8'),
-    (365, 95, "🤝", "Teamwork", "Collaborative & Supportive", '#22c55e'),
-    (670, 95, "💬", "Communication", "Clear & Expressive", '#60a5fa'),
-    (60, 225, "🎨", "Creativity", "Innovative & Unique", '#f472b6'),
-    (365, 225, "⏳", "Time Management", "Punctual & Organized", '#facc15'),
-    (670, 225, "🚀", "Adaptability", "Flexible & Fast Learner", '#a78bfa')
+    (60, 95, "Problem Solving", "Analytical & Logical", '#38bdf8'),
+    (365, 95, "Teamwork", "Collaborative & Supportive", '#22c55e'),
+    (670, 95, "Communication", "Clear & Expressive", '#60a5fa'),
+    (60, 225, "Creativity", "Innovative & Unique", '#f472b6'),
+    (365, 225, "Time Management", "Punctual & Organized", '#facc15'),
+    (670, 225, "Adaptability", "Flexible & Fast Learner", '#a78bfa')
 ]
 
-for x, y, emoji, title, sub, stroke in cards:
+for x, y, title, sub, stroke in cards:
     draw.rounded_rectangle([x, y, x+270, y+100], radius=16, fill='#0b132b', outline=stroke, width=2)
-    draw.text((x+20, y+35), emoji, fill='#ffffff', font=font_title)
-    draw.text((x+65, y+28), title, fill='#ffffff', font=font_bold)
-    draw.text((x+65, y+52), sub, fill=stroke, font=font_sub)
+    draw.ellipse([x+20, y+28, x+64, y+72], fill='#070a1d', outline=stroke, width=2)
+    draw.text((x+82, y+28), title, fill='#ffffff', font=font_bold)
+    draw.text((x+82, y+52), sub, fill=stroke, font=font_sub)
 
 img.save('assets/soft-skills.png')
 print('Successfully saved assets/soft-skills.png')
