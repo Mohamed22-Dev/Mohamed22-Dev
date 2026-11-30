@@ -2,17 +2,29 @@
   <img src="./header.svg" width="100%" alt="El Hairche Mohamed Header" />
 </p>
 
+<!-- 1. ABOUT ME -->
 <p align="center">
   <a href="mailto:elhaircheemohamed@gmail.com">
     <img src="./assets/about-me.svg" width="100%" alt="About Me - Mohamed El Hairche" />
   </a>
 </p>
 
-<a href="https://github.com/Mohamed22-Dev" target="_blank" rel="noreferrer">
-  <img src="https://img.shields.io/github/followers/Mohamed22-Dev?logo=github&style=for-the-badge&color=00F7FF&labelColor=0f172a" />
-</a>
+<p align="center">
+  <a href="https://github.com/Mohamed22-Dev" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/github/followers/Mohamed22-Dev?logo=github&style=for-the-badge&color=00F7FF&labelColor=0f172a" />
+  </a>
+</p>
 
+---
 
+<!-- 2. SOFT SKILLS -->
+<p align="center">
+  <img src="./assets/soft-skills.svg" width="100%" alt="Soft Skills - Mohamed El Hairche" />
+</p>
+
+---
+
+<!-- 3. TECH STACK / SKILLS -->
 <h2 align="center">🪐 MY TECH UNIVERSE</h2>
 <p align="center"><em>"Exploring the technologies that power my creativity."</em></p>
 
@@ -26,12 +38,7 @@
 
 ---
 
-<p align="center">
-  <img src="./assets/soft-skills.svg" width="100%" alt="Soft Skills - Mohamed El Hairche" />
-</p>
-
----
-
+<!-- 4. GITHUB STATS -->
 <h2 align="center">📊 COSMIC GITHUB DASHBOARD</h2>
 <p align="center"><em>"Real-time dynamic activity and achievements powered by GitHub API."</em></p>
 
@@ -64,7 +71,49 @@
 
 ---
 
-## 🌐 Connect With Me
+<!-- 5. MY PROJECTS – EXPLORE MY UNIVERSE -->
+<h2 align="center">🚀 MY PROJECTS – EXPLORE MY UNIVERSE</h2>
+<p align="center"><em>"Floating project moons orbiting in my personal coding universe."</em></p>
+
+<!-- 2x2 Galaxy Grid of Project Cards -->
+<table align="center" width="100%" style="background: linear-gradient(135deg, #070a1d 0%, #0a0e28 50%, #040614 100%); border: 1.5px solid #1e293b; border-radius: 20px; padding: 15px; box-sizing: border-box;">
+  <!-- Row 1: MOON 01 & MOON 02 -->
+  <tr>
+    <td align="left" width="50%" style="padding: 12px; vertical-align: top;">
+      <p align="left" style="color: #facc15; font-family: monospace; font-size: 13px; font-weight: bold; letter-spacing: 2px; margin: 0 0 6px 4px;">🪐 MOON 01</p>
+      <a href="https://github.com/Mohamed22-Dev/TintVision" target="_blank">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohamed22-Dev&repo=TintVision&theme=tokyonight&bg_color=070a1d&title_color=facc15&text_color=ffffff&icon_color=38bdf8&border_color=1e293b&show_owner=false" width="100%" alt="TintVision" />
+      </a>
+    </td>
+    <td align="left" width="50%" style="padding: 12px; vertical-align: top;">
+      <p align="left" style="color: #facc15; font-family: monospace; font-size: 13px; font-weight: bold; letter-spacing: 2px; margin: 0 0 6px 4px;">🪐 MOON 02</p>
+      <a href="https://github.com/Mohamed22-Dev/VYORA" target="_blank">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohamed22-Dev&repo=VYORA&theme=tokyonight&bg_color=070a1d&title_color=facc15&text_color=ffffff&icon_color=38bdf8&border_color=1e293b&show_owner=false" width="100%" alt="VYORA" />
+      </a>
+    </td>
+  </tr>
+
+  <!-- Row 2: MOON 03 & MOON 04 -->
+  <tr>
+    <td align="left" width="50%" style="padding: 12px; vertical-align: top;">
+      <p align="left" style="color: #facc15; font-family: monospace; font-size: 13px; font-weight: bold; letter-spacing: 2px; margin: 0 0 6px 4px;">🪐 MOON 03</p>
+      <a href="https://github.com/Mohamed22-Dev/AquaTrack" target="_blank">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohamed22-Dev&repo=AquaTrack&theme=tokyonight&bg_color=070a1d&title_color=facc15&text_color=ffffff&icon_color=38bdf8&border_color=1e293b&show_owner=false" width="100%" alt="AquaTrack" />
+      </a>
+    </td>
+    <td align="left" width="50%" style="padding: 12px; vertical-align: top;">
+      <p align="left" style="color: #facc15; font-family: monospace; font-size: 13px; font-weight: bold; letter-spacing: 2px; margin: 0 0 6px 4px;">🪐 MOON 04</p>
+      <a href="https://github.com/Mohamed22-Dev/Suiverliverson" target="_blank">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohamed22-Dev&repo=Suiverliverson&theme=tokyonight&bg_color=070a1d&title_color=facc15&text_color=ffffff&icon_color=38bdf8&border_color=1e293b&show_owner=false" width="100%" alt="Suiverliverson" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+<!-- 6. CONNECT WITH ME -->
+<h2 align="center">🌐 CONNECT WITH ME</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohamde-el-hairche-668b23438/" target="_blank">
