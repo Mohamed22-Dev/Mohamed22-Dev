@@ -12,6 +12,51 @@
   <img src="https://img.shields.io/github/followers/Mohamed22-Dev?logo=github&style=for-the-badge&color=00F7FF&labelColor=0f172a" />
 </a>
 
+---
+
+## 🎥 Coding Vibes
+
+<p align="center">
+  <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="320"/>
+  
+  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGl2cWowbTZud2I3ZTZodDVrMHoybXh0Z3BzMDcyeTk1cnp2OTJ4cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HCevnBRJE6Z6n2VqlG/giphy.gif" width="210"/>
+</p>
+
+---
+
+## 🛠️ Tech Stack ⚡ 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Kawtar-Elg/KAWTAR-Elg/main/coding-typing.gif" width="350"/>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,py,arduino,c,discord,gmail,instagram,linkedin,pycharm,vscode,windows,=dark" />
+</p>
+
+<p align="center">
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDliOTl1OWgzeGxybXV3Mmh1dW9xcXJud2hodmNleHQzMWVpamZ5NCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/cn2noc6qR0HjAfVzmn/giphy.gif" width="300" />
+</p>
+
+---
+
+<h2 align="center">🪐 MY TECH UNIVERSE</h2>
+<p align="center"><em>"Exploring the technologies that power my creativity."</em></p>
+
+<p align="center">
+  <img src="./developer-galaxy.svg" width="100%" alt="My Tech Universe - Developer Galaxy" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,java,html,css,js,bootstrap,php,firebase,mysql,git,github,arduino,c,discord&theme=dark" alt="Technologies Orbiting My Universe" />
+</p>
+
+---
+
+<p align="center">
+  <img src="./assets/soft-skills.svg" width="100%" alt="Soft Skills - Mohamed El Hairche" />
+</p>
+
+---
 
 <h2 align="center">📊 COSMIC GITHUB DASHBOARD</h2>
 <p align="center"><em>"Real-time dynamic activity and achievements powered by GitHub API."</em></p>
