@@ -58,11 +58,11 @@
     <td align="center" style="padding: 10px;">
       <p align="center">
         <a href="https://github.com/Mohamed22-Dev">
-          <img src="https://github-readme-stats.vercel.app/api?username=Mohamed22-Dev&show_icons=true&theme=tokyonight&bg_color=070a1d&title_color=facc15&text_color=ffffff&icon_color=38bdf8&border_color=1e293b&rank_icon=github" height="180" alt="Mohamed22-Dev General GitHub Stats" />
+          <img src="https://github-readme-stats.vercel.app/api?username=Mohamed22-Dev&show_icons=true&theme=tokyonight&rank_icon=github" height="180" alt="Mohamed22-Dev General GitHub Stats" />
         </a>
         &nbsp;
         <a href="https://github.com/Mohamed22-Dev">
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed22-Dev&layout=compact&theme=tokyonight&bg_color=070a1d&title_color=facc15&text_color=ffffff&icon_color=38bdf8&border_color=1e293b&hide_progress=false" height="180" alt="Mohamed22-Dev Top Languages" />
+          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed22-Dev&layout=compact&theme=tokyonight" height="180" alt="Mohamed22-Dev Top Languages" />
         </a>
       </p>
     </td>
