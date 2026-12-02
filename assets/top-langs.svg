@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="180" viewBox="0 0 350 180" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a1d"/>
+      <stop offset="100%" stop-color="#040614"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Card -->
+  <rect width="350" height="180" rx="12" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Title -->
+  <text x="20" y="32" fill="#facc15" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="800">Most Used Languages</text>
+
+  <!-- Progress Bar Container -->
+  <g transform="translate(20, 50)">
+    <!-- Bar Background -->
+    <rect width="310" height="12" rx="6" fill="#1e293b"/>
+    <!-- Kotlin (80.5%) -->
+    <rect width="249" height="12" rx="6" fill="#7c3aed"/>
+    <!-- HTML (12.6%) -->
+    <rect x="249" width="39" height="12" rx="0" fill="#f97316"/>
+    <!-- Python (6.9%) -->
+    <rect x="288" width="22" height="12" rx="6" fill="#3b82f6"/>
+  </g>
+
+  <!-- Legend Items -->
+  <g transform="translate(20, 95)" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700">
+    <!-- Kotlin -->
+    <g transform="translate(0, 0)">
+      <circle cx="6" cy="6" r="5" fill="#7c3aed"/>
+      <text x="18" y="10" fill="#ffffff">Kotlin <tspan fill="#a78bfa">80.47%</tspan></text>
+    </g>
+
+    <!-- HTML -->
+    <g transform="translate(160, 0)">
+      <circle cx="6" cy="6" r="5" fill="#f97316"/>
+      <text x="18" y="10" fill="#ffffff">HTML <tspan fill="#fdba74">12.59%</tspan></text>
+    </g>
+
+    <!-- Python -->
+    <g transform="translate(0, 35)">
+      <circle cx="6" cy="6" r="5" fill="#3b82f6"/>
+      <text x="18" y="10" fill="#ffffff">Python <tspan fill="#93c5fd">6.95%</tspan></text>
+    </g>
+  </g>
+</svg>
