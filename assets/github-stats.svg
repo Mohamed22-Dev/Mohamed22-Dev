@@ -36,7 +36,7 @@
 
     <!-- Contributed Repos -->
     <text x="20" y="158" fill="#38bdf8">📁 <tspan fill="#e2e8f0">Contributed to (last year):</tspan></text>
-    <text x="210" y="158" fill="#ffffff" text-anchor="end">42</text>
+    <text x="210" y="158" fill="#ffffff" text-anchor="end">41</text>
   </g>
 
   <!-- Glowing Octocat Ring Graphic -->
